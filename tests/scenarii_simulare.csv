@@ -1,0 +1,72 @@
+# Scenarii de Simulare - FixItNow
+# Acest fisier contine cereri organizate strategic pentru testarea simularii
+
+# SCENARIU 1: Alocare echilibrata
+# 9 cereri pentru 3 tehnicieni - fiecare ar trebui sa primeasca ~3 cereri
+# Tehnicieni disponibili (din angajati_validi.csv):
+# - ID 3 (Georgescu): Frigider Samsung, Frigider LG
+# - ID 4 (Marinescu): Televizor Samsung, Televizor LG, Televizor Philips
+# - ID 5 (Dumitrescu): MasinaSpalat Bosch, MasinaSpalat Whirlpool, MasinaSpalat Arctic
+
+id,tip,marca,model,anFabricatie,pretCatalog,specificatie,timestamp,nivelComplexitate,scenariu
+201,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 08:00,2,S1-Alocare_echilibrata
+202,Televizor,Samsung,SmartTV55,2021,3500.00,139.7,2026-01-10 08:05,2,S1-Alocare_echilibrata
+203,MasinaSpalat,Bosch,Serie6_8kg,2022,3000.00,8.0,2026-01-10 08:10,1,S1-Alocare_echilibrata
+204,Frigider,LG,NoFrost500,2021,2800.00,1,2026-01-10 08:15,3,S1-Alocare_echilibrata
+205,Televizor,LG,OLED55,2021,4200.00,139.7,2026-01-10 08:20,3,S1-Alocare_echilibrata
+206,MasinaSpalat,Whirlpool,Supreme8,2021,2200.00,8.0,2026-01-10 08:25,2,S1-Alocare_echilibrata
+207,Frigider,Samsung,CoolMax,2019,2200.00,1,2026-01-10 08:30,2,S1-Alocare_echilibrata
+208,Televizor,Philips,Ambilight50,2021,3100.00,127.0,2026-01-10 08:35,3,S1-Alocare_echilibrata
+209,MasinaSpalat,Arctic,ArcticWash6,2020,1400.00,6.0,2026-01-10 08:40,1,S1-Alocare_echilibrata
+
+# SCENARIU 2: Cereri in asteptare
+# 15 cereri pentru 3 tehnicieni (max 9 active) - 6 ar trebui sa ramana in asteptare
+210,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 09:00,1,S2-Cereri_asteptare
+211,Frigider,LG,NoFrost500,2021,2800.00,1,2026-01-10 09:05,1,S2-Cereri_asteptare
+212,Frigider,Samsung,CoolMax,2019,2200.00,1,2026-01-10 09:10,1,S2-Cereri_asteptare
+213,Televizor,Samsung,SmartTV55,2021,3500.00,139.7,2026-01-10 09:15,1,S2-Cereri_asteptare
+214,Televizor,LG,OLED55,2021,4200.00,139.7,2026-01-10 09:20,1,S2-Cereri_asteptare
+215,Televizor,Philips,Ambilight50,2021,3100.00,127.0,2026-01-10 09:25,1,S2-Cereri_asteptare
+216,MasinaSpalat,Bosch,Serie6_8kg,2022,3000.00,8.0,2026-01-10 09:30,1,S2-Cereri_asteptare
+217,MasinaSpalat,Whirlpool,Supreme8,2021,2200.00,8.0,2026-01-10 09:35,1,S2-Cereri_asteptare
+218,MasinaSpalat,Arctic,ArcticWash6,2020,1400.00,6.0,2026-01-10 09:40,1,S2-Cereri_asteptare
+219,Frigider,LG,EcoFresh,2018,1900.00,0,2026-01-10 09:45,2,S2-Cereri_asteptare
+220,Televizor,Samsung,QLED65,2022,5500.00,165.1,2026-01-10 09:50,2,S2-Cereri_asteptare
+221,MasinaSpalat,Bosch,Serie4_7kg,2020,2500.00,7.0,2026-01-10 09:55,2,S2-Cereri_asteptare
+222,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 10:00,2,S2-Cereri_asteptare
+223,Televizor,LG,NanoCell65,2020,3800.00,165.1,2026-01-10 10:05,2,S2-Cereri_asteptare
+224,MasinaSpalat,Whirlpool,FreshCare7,2019,1900.00,7.0,2026-01-10 10:10,2,S2-Cereri_asteptare
+
+# SCENARIU 3: Specializari specifice
+# Cereri care pot fi alocate doar anumitor tehnicieni
+# Doar tehnicianul ID 6 (Constantinescu) poate repara Frigider Arctic
+225,Frigider,Arctic,ArcticPlus,2020,1500.00,1,2026-01-10 10:30,2,S3-Specializari
+226,Frigider,Arctic,FreshZone,2019,1400.00,0,2026-01-10 10:35,3,S3-Specializari
+227,Frigider,Arctic,ArcticPlus,2020,1500.00,1,2026-01-10 10:40,2,S3-Specializari
+
+# SCENARIU 4: Finalizare rapida si realocare
+# Cereri cu durata scurta (complexitate 1, aparate noi) care se finalizeaza repede
+# Durata = vechime * complexitate, unde vechime = 2026 - anFabricatie
+230,MasinaSpalat,Bosch,Serie6_8kg,2022,3000.00,8.0,2026-01-10 11:00,1,S4-Finalizare_rapida
+231,Frigider,Bosch,VitaFresh,2022,3200.00,1,2026-01-10 11:05,1,S4-Finalizare_rapida
+232,Televizor,Samsung,QLED65,2022,5500.00,165.1,2026-01-10 11:10,1,S4-Finalizare_rapida
+233,MasinaSpalat,Bosch,Serie6_8kg,2022,3000.00,8.0,2026-01-10 11:15,1,S4-Finalizare_rapida
+234,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 11:20,1,S4-Finalizare_rapida
+235,Televizor,LG,OLED55,2021,4200.00,139.7,2026-01-10 11:25,1,S4-Finalizare_rapida
+
+# SCENARIU 5: Complexitate maxima si aparate vechi
+# Cereri cu durata mare (complexitate 5, aparate vechi)
+# Durata = (2026-2017) * 5 = 45 unitati de timp pentru aparate din 2017
+240,Frigider,Bosch,ClassicCool,2017,1800.00,0,2026-01-10 12:00,5,S5-Durata_mare
+241,Frigider,LG,EcoFresh,2018,1900.00,0,2026-01-10 12:05,5,S5-Durata_mare
+242,Televizor,Arctic,LED40,2018,1500.00,101.6,2026-01-10 12:10,5,S5-Durata_mare
+243,MasinaSpalat,Arctic,EcoWash7,2018,1300.00,7.0,2026-01-10 12:15,5,S5-Durata_mare
+
+# SCENARIU 6: Toate cererile pentru acelasi tip
+# Testare caz limita - toate cererile pentru Frigider Samsung
+250,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 13:00,2,S6-Acelasi_tip
+251,Frigider,Samsung,CoolMax,2019,2200.00,1,2026-01-10 13:05,3,S6-Acelasi_tip
+252,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 13:10,2,S6-Acelasi_tip
+253,Frigider,Samsung,CoolMax,2019,2200.00,1,2026-01-10 13:15,4,S6-Acelasi_tip
+254,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 13:20,1,S6-Acelasi_tip
+255,Frigider,Samsung,CoolMax,2019,2200.00,1,2026-01-10 13:25,3,S6-Acelasi_tip

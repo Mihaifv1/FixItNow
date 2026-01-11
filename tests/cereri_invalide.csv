@@ -1,0 +1,13 @@
+id,tip,marca,model,anFabricatie,pretCatalog,specificatie,timestamp,nivelComplexitate,motivEroare
+101,Frigider,Siemens,CoolMaster,2020,2500.00,1,2026-01-10 14:00,3,Marca necunoscuta - Siemens nu e in catalog
+102,Televizor,Sony,Bravia55,2021,4000.00,139.7,2026-01-10 14:15,2,Marca necunoscuta - Sony nu e in catalog
+103,MasinaSpalat,Electrolux,PerfectCare,2020,2300.00,8.0,2026-01-10 14:30,4,Marca necunoscuta - Electrolux nu e in catalog
+104,Frigider,Samsung,ModelNecunoscut,2020,2500.00,1,2026-01-10 14:45,3,Model necunoscut - Samsung are alte modele
+105,Televizor,LG,ModelInexistent,2021,3500.00,139.7,2026-01-10 15:00,2,Model necunoscut - LG nu are acest model
+106,Cuptor,Samsung,SmartOven,2020,1800.00,50.0,2026-01-10 15:15,3,Tip aparat necunoscut - Cuptor nu e in catalog
+107,Aspirator,Bosch,PowerPro,2021,800.00,2000.0,2026-01-10 15:30,2,Tip aparat necunoscut - Aspirator nu e in catalog
+108,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 15:45,0,Nivel complexitate 0 - nu poate fi reparat
+109,Televizor,LG,OLED55,2021,4200.00,139.7,2026-01-10 16:00,6,Nivel complexitate invalid - peste 5
+110,MasinaSpalat,Bosch,Serie6_8kg,2022,3000.00,8.0,2026-01-10 16:15,-1,Nivel complexitate invalid - negativ
+111,Frigider,LG,NoFrost500,2021,2800.00,1,2026-01-10 09:00,3,Timestamp duplicat - acelasi ca cererea 1
+112,Televizor,Samsung,SmartTV55,2021,3500.00,139.7,invalid-timestamp,2,Timestamp format gresit

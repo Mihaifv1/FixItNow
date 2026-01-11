@@ -1,0 +1,11 @@
+tip,id,nume,prenume,cnp,dataAngajarii,oras,specializari,motivEroare
+2,11,Pop,Alexandru,12345,10.05.2020,Bucuresti,Frigider:Samsung,CNP invalid - lungime incorecta
+2,12,Marin,Diana,1234567890123,15.06.2021,Cluj,Televizor:LG,CNP invalid - cifra de control gresita
+1,13,Ab,Mihai,1900723678901,20.07.2019,Bucuresti,,Nume prea scurt
+2,14,Cristescu,An,2860409789012,25.08.2020,Iasi,MasinaSpalat:Bosch,Prenume prea scurt
+3,15,NumerePreaLungCareDepasesteLimitaDeTreizeci,Ion,1800512345678,30.09.2021,Bucuresti,,Nume prea lung
+2,16,Ionescu,PrenumePreaLungCareDepasesteLimitaDeTreizeci,2850623456789,05.10.2022,Timisoara,Frigider:LG,Prenume prea lung
+1,17,Georgescu,Andrei,6100512345671,10.01.2023,Bucuresti,,Varsta sub 16 ani - nascut in 2010
+2,18,Popescu,Maria,6080623456782,15.02.2022,Cluj,Televizor:Samsung,Varsta sub 16 ani - nascut in 2008
+3,19,Vasilescu,Ion,ABCD567890123,20.03.2021,Iasi,,CNP invalid - contine litere
+1,20,Dumitrescu,Elena,180051234567,25.04.2020,Bucuresti,,CNP invalid - doar 12 cifre

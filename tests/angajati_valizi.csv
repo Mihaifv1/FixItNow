@@ -1,0 +1,12 @@
+tip,id,nume,prenume,cnp,dataAngajarii,oras,specializari
+3,1,Popescu,Ion,1800101123450,15.03.2020,Bucuresti,
+1,2,Ionescu,Maria,2850223234561,10.01.2021,Bucuresti,
+2,3,Georgescu,Andrei,1920315345673,05.06.2019,Cluj,Frigider:Samsung;Frigider:LG
+2,4,Marinescu,Elena,2880425456785,12.09.2020,Bucuresti,Televizor:Samsung;Televizor:LG;Televizor:Philips
+2,5,Dumitrescu,Mihai,1750512567890,20.02.2018,Iasi,Masina de spalat:Bosch;Masina de spalat:Whirlpool;Masina de spalat:Arctic
+2,6,Constantinescu,Ana,2910604678902,08.07.2021,Bucuresti,Frigider:Arctic;Frigider:Bosch;Televizor:Samsung
+2,7,Vasilescu,Cristian,1830721789011,15.11.2019,Timisoara,Masina de spalat:Samsung;Masina de spalat:LG;Frigider:Samsung
+2,8,Stanescu,Ioana,2870615890128,03.04.2022,Bucuresti,Televizor:LG;Televizor:Arctic;Masina de spalat:Whirlpool
+1,9,Popa,Gabriel,1900723901234,25.08.2021,Constanta,
+2,10,Radu,Cristina,2860409122348,18.05.2020,Bucuresti,Frigider:LG;Frigider:Whirlpool;Televizor:Philips
+

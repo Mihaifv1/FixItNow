@@ -1,0 +1,21 @@
+id,tip,marca,model,anFabricatie,pretCatalog,specificatie,timestamp,nivelComplexitate
+1,Frigider,Samsung,Frost200,2020,2500.00,1,2026-01-10 09:00,2
+2,Frigider,LG,NoFrost500,2021,2800.00,1,2026-01-10 09:15,3
+3,Televizor,Samsung,SmartTV55,2021,3500.00,139.7,2026-01-10 09:30,2
+4,Televizor,LG,OLED55,2021,4200.00,139.7,2026-01-10 09:45,4
+5,MasinaSpalat,Bosch,Serie6_8kg,2022,3000.00,8.0,2026-01-10 10:00,1
+6,MasinaSpalat,Whirlpool,Supreme8,2021,2200.00,8.0,2026-01-10 10:15,3
+7,Frigider,Arctic,ArcticPlus,2020,1500.00,1,2026-01-10 10:30,2
+8,Frigider,Bosch,VitaFresh,2022,3200.00,1,2026-01-10 10:45,5
+9,Televizor,Philips,Ambilight50,2021,3100.00,127.0,2026-01-10 11:00,3
+10,MasinaSpalat,Samsung,WashPro8,2021,2400.00,8.0,2026-01-10 11:15,2
+11,MasinaSpalat,LG,DirectDrive7,2021,2300.00,7.0,2026-01-10 11:30,4
+12,Frigider,Samsung,CoolMax,2019,2200.00,1,2026-01-10 11:45,3
+13,Televizor,Samsung,QLED65,2022,5500.00,165.1,2026-01-10 12:00,5
+14,Frigider,LG,EcoFresh,2018,1900.00,0,2026-01-10 12:15,2
+15,MasinaSpalat,Arctic,ArcticWash6,2020,1400.00,6.0,2026-01-10 12:30,1
+16,Televizor,LG,NanoCell65,2020,3800.00,165.1,2026-01-10 12:45,3
+17,Frigider,Whirlpool,Supreme6,2021,2600.00,1,2026-01-10 13:00,2
+18,MasinaSpalat,Bosch,Serie4_7kg,2020,2500.00,7.0,2026-01-10 13:15,4
+19,Televizor,Arctic,SmartView43,2020,1800.00,109.2,2026-01-10 13:30,2
+20,Frigider,Arctic,FreshZone,2019,1400.00,0,2026-01-10 13:45,3
